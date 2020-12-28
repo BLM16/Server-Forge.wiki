@@ -1,0 +1,1 @@
+Server Forge is licensed under the [MIT license](https://github.com/BLM16/Server-Forge/blob/master/LICENSE)
