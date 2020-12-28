@@ -18,4 +18,4 @@ To build the app for distribution without debug info, use this command:
 sf build
 ```
 
-For more information on the premade scripts and usage of [sf.bat](https://github.com/BLM16/Server-Forge/blob/master/sf.bat), look at [this page]().
+For more information on the premade scripts and usage of [sf.bat](https://github.com/BLM16/Server-Forge/blob/master/sf.bat), look at [this page](https://github.com/BLM16/Server-Forge/wiki/sf.bat-usage).
