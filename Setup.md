@@ -9,3 +9,7 @@ Once you have downloaded it, run the exe file. It will look something like this:
 ![add to path example image](https://webcheerz.com/wp-content/uploads/2017/04/Screenshot_2.png)
 
 From here, you can click _install now_ and python will set everything up for you. If you want to customize your installation, there are other tutorials if you need help with it.
+
+---
+
+To get the latest server.jar file (server version for Minecraft), click [here](https://www.minecraft.net/en-us/download/server) and download the latest .jar file. Save it as "server.jar.template" to the [templates folder](https://github.com/BLM16/Server-Forge/tree/master/Server%20Forge/templates).
