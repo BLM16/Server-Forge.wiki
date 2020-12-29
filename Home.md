@@ -5,7 +5,7 @@
 
 ![](https://repository-images.githubusercontent.com/323967451/61364280-48f7-11eb-918f-f3e6e5b6ced6)
 
-Author: [Bradley Myers](https://github.com/BLM16/)
+Developer: [Bradley Myers](https://github.com/BLM16/)
 
 ---
 
