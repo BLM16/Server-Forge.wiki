@@ -1,6 +1,6 @@
 [sf.bat](https://github.com/BLM16/Server-Forge/blob/master/sf.bat) is a file which has premade scripts in it to assist you with development. This is the equivalent of a [Makefile](https://en.wikipedia.org/wiki/Makefile).
 
-All the commands documented here assume that you are in the root folder. To run a command outside of that folder, use `path/to/sf.bat/file/sf command`.
+All the commands documented here assume that you are in the root folder. To run a command outside of that folder, use `path/to/sf.bat/file/sf command`. The file will automatically correct the path so there is no difference as to where you run it from.
 
 For more info on a script, click the appropriate link below.
 * [build](#build)
