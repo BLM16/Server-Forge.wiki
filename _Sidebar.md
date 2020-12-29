@@ -5,8 +5,8 @@
 * [Compiling and Distribution](https://github.com/BLM16/Server-Forge/wiki/Compiling-and-Distribution)
 * [sf.bat usage](https://github.com/BLM16/Server-Forge/wiki/sf.bat-usage)
 
-<ul class="list-style-none">
-  <li class="box-row">
+<ul class="m-0 p-0 list-style-none">
+  <li class="Box-row">
     <strong>
       <a class="d-block" href="https://github.com/BLM16/Server-Forge/wiki">Home</a>
     </strong>
