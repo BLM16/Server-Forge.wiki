@@ -12,4 +12,4 @@ From here, you can click _install now_ and python will set everything up for you
 
 ---
 
-To get the latest server.jar file (server version for Minecraft), click [here](https://www.minecraft.net/en-us/download/server) and download the latest .jar file. Save it as "server.jar.template" to the [templates folder](https://github.com/BLM16/Server-Forge/tree/master/Server%20Forge/templates).
+To download the latest server.jar file (server file for Minecraft), click [here](https://www.minecraft.net/en-us/download/server).
