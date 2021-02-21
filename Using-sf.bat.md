@@ -44,7 +44,7 @@ sf devbuild
 | "Server Forge/Main.py"                   | Specifies what the main/entry file for our app is.                                                       |
 | --name="ServerForge"                     | Tells pyinstaller what to name the exe. If not specified, it would end up being Main because that is the entry file's name |
 | --icon="Server Forge/assets/Favicon.ico" | Tells pyinstaller to use that as the exe's icon. It will appear in the taskbar, and as the app's icon in file explorer. |
-| --add-data "file/path;destination"       | Adds the specified path's contents to the destination. We use this to add our favicon to an assets folder and the server templates to a templates folder that is bundled into the exe. |
+| --add-data "file/path;destination"       | Adds the specified path's contents to the destination. We use this to add our favicon and templates to an assets folder that is bundled into the exe. |
 | --onefile                                | Tells pyinstaller to make a single exe file instead of a folder full of dll files and other binaries. |
 | --windowed                               | Doesn't show a terminal when the exe is launched. Used frequently with GUI apps so that there isn't an unnecessary terminal. |
 | --debug=all                              | Shows debug info for your application. Setting `debug=all` covers all the debug errors. For more info, click [here](https://pyinstaller.readthedocs.io/en/stable/man/pyinstaller.html?highlight=debug#pyinstaller-how-to-generate). |
